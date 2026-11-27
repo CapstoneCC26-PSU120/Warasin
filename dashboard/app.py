@@ -356,3 +356,6 @@ for col, (icon, title, desc, color, page_path) in zip(nav_cols, nav_pages):
 # ── FOOTER ──────────────────────────────────────────────────────
 st.markdown('<hr class="divider">', unsafe_allow_html=True)
 st.markdown('<p class="footer">WarasIn · Coding Camp 2026 · CC26-PSU120</p>', unsafe_allow_html=True)
+
+
+print("check shometing")
